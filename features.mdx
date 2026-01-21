@@ -1,0 +1,116 @@
+---
+title: Key Features
+description: Dive into the main capabilities of renatkram1352 that enable seamless documentation management and team productivity.
+---
+
+## Overview
+
+renatkram1352 empowers you to organize, search, integrate, and share your documentation efficiently. You gain tools for structuring content hierarchically, advanced search capabilities, seamless integrations with your workflow, and flexible export options. These features boost team productivity by centralizing knowledge and enabling quick access.
+
+<Columns cols={2}>
+  <Card title="Document Organization" icon="folder" href="#document-organization">
+    Structure your docs with folders, tags, and versioning.
+  </Card>
+  <Card title="Search & Filtering" icon="search" href="#search-filtering">
+    Find content instantly with full-text search and filters.
+  </Card>
+  <Card title="Integrations" icon="plug" href="#integrations">
+    Connect to GitHub, Slack, and more for automated workflows.
+  </Card>
+  <Card title="Export & Sharing" icon="share-2" href="#export-sharing">
+    Export to PDF, Markdown, or share secure links.
+  </Card>
+</Columns>
+
+## Document Organization Tools
+
+You organize documents using folders, tags, and version history. Create nested hierarchies to mirror your project structure. Assign tags like `api`, `frontend`, or `deprecated` for quick categorization.
+
+<Callout kind="tip">
+  Use tags alongside folders for multi-dimensional organization. For example, tag docs with `v2.0` to track releases.
+</Callout>
+
+```javascript
+// Example: Create a folder via API
+const response = await fetch('https://api.example.com/folders', {
+  method: 'POST',
+  headers: { 'Authorization': `Bearer ${YOUR_API_KEY}` },
+  body: JSON.stringify({
+    name: 'API Docs',
+    parentId: 'proj-123',
+    tags: ['api', 'reference']
+  })
+});
+```
+
+## Search and Filtering
+
+Perform full-text searches across all documents. Filter by tags, authors, dates, or custom metadata. Results update in real-time as you refine filters.
+
+<Tabs>
+  <Tab title="Basic Search" icon="search">
+    Search for keywords like "authentication" to retrieve relevant pages.
+  </Tab>
+  <Tab title="Advanced Filters" icon="filter">
+    Combine filters: `tag:api AND author:team-lead AND updated>2024-01-01`.
+  </Tab>
+</Tabs>
+
+## Integration Options
+
+Integrate renatkram1352 with your tools. Sync docs from GitHub repos, post updates to Slack, or trigger webhooks on changes.
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  // GitHub webhook handler example
+  app.post('/webhook/github', async (req, res) => {
+    const { repository, ref } = req.body;
+    await updateDocs(repository.name, ref);
+    res.status(200).send('OK');
+  });
+  ```
+  ```python
+  # Python webhook example
+  import requests
+
+  def handle_webhook(payload):
+      repo = payload['repository']['name']
+      ref = payload['ref']
+      requests.post('https://api.example.com/sync', json={'repo': repo, 'ref': ref})
+  ```
+</CodeGroup>
+
+<ParamField path="repo" param-type="string" required="true">
+  GitHub repository name.
+</ParamField>
+
+<ParamField header="X-GitHub-Event" param-type="string">
+  Event type like `push` or `pull_request`.
+</ParamField>
+
+## Export and Sharing
+
+Export documents to PDF, HTML, or Markdown. Generate shareable links with permissions like view-only or edit access.
+
+<Steps>
+  <Step title="Export a Document" icon="download">
+    Select the document, choose format (PDF/Markdown), and click Export.
+  </Step>
+  <Step title="Share Securely" icon="share">
+    Generate a link, set expiration (e.g., 7 days), and restrict to email domains.
+  </Step>
+  <Step title="Embed in Sites" icon="code">
+    Copy the embed code for your website.
+  </Step>
+</Steps>
+
+```html
+<!-- Embed example -->
+<iframe src="https://docs.example.com/embed/doc-123" width="100%" height="600"></iframe>
+```
+
+<Expandable title="Advanced Export Options" default-open="false">
+  Customize exports with CSS themes or include/exclude sections via API parameters.
+</Expandable>
+
+These features work together to streamline your documentation workflow. Start by organizing your content, then leverage search and integrations for efficiency.

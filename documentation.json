@@ -1,0 +1,122 @@
+{
+  "name": "renatkram1352",
+  "initialRoute": "introduction",
+  "colors": {
+    "light": {
+      "brand": "#3B82F6"
+    },
+    "dark": {
+      "brand": "#6ca1f8"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "icon": "book",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "icon": "rocket",
+            "pages": [
+              {
+                "title": "Introduction",
+                "path": "introduction",
+                "icon": "star"
+              },
+              {
+                "title": "Quickstart",
+                "path": "quickstart",
+                "icon": "zap"
+              }
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "icon": "layers",
+            "pages": [
+              {
+                "title": "Concepts",
+                "path": "concepts",
+                "icon": "file-text"
+              },
+              {
+                "title": "Features",
+                "path": "features",
+                "icon": "file-text"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "icon": "code",
+        "groups": [
+          {
+            "group": "Endpoints",
+            "openapi": "openapi.yaml"
+          }
+        ]
+      },
+      {
+        "tab": "Help Center",
+        "icon": "book",
+        "pages": [
+          {
+            "title": "Help Center",
+            "path": "help-center",
+            "icon": "home"
+          },
+          {
+            "group": "FAQs",
+            "icon": "file-text",
+            "expandable": false,
+            "pages": [
+              {
+                "title": "Getting Started with renatkram1352",
+                "path": "help-center/faq/getting-started-renatkram1352",
+                "icon": "file-text"
+              }
+            ]
+          },
+          {
+            "group": "Troubleshooting",
+            "icon": "file",
+            "expandable": false,
+            "pages": [
+              {
+                "title": "Page Not Loading",
+                "path": "help-center/troubleshooting/page-not-loading",
+                "icon": "file"
+              }
+            ]
+          },
+          {
+            "group": "Guides",
+            "icon": "book",
+            "expandable": false,
+            "pages": [
+              {
+                "title": "Create New Doc",
+                "path": "help-center/guides/create-new-doc",
+                "icon": "file-text"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Changelog",
+        "icon": "clock",
+        "pages": [
+          {
+            "title": "Release History",
+            "path": "changelog",
+            "icon": "history"
+          }
+        ]
+      }
+    ]
+  }
+}

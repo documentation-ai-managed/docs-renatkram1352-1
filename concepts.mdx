@@ -1,0 +1,130 @@
+---
+title: Core Concepts
+description: Learn the foundational principles of renatkram1352 to effectively structure and maintain your documentation spaces.
+---
+
+## Overview
+
+renatkram1352 organizes your project documentation into flexible spaces. You create spaces to group related docs, manage hierarchies, version content, and collaborate with teams. These concepts form the foundation for scalable documentation.
+
+<Columns cols={2}>
+  <Card title="Documentation Spaces" icon="book-open" href="#documentation-spaces">
+    Containerize your docs logically.
+  </Card>
+  <Card title="Project Hierarchy" icon="layers" href="#project-hierarchy">
+    Structure content with nested organization.
+  </Card>
+  <Card title="Content Versioning" icon="git-branch" href="#content-versioning">
+    Track changes over time seamlessly.
+  </Card>
+  <Card title="Collaboration Model" icon="users" href="#collaboration-model">
+    Work together without conflicts.
+  </Card>
+</Columns>
+
+## Documentation Spaces
+
+Documentation spaces act as top-level containers in renatkram1352. You use them to separate docs for different projects, products, or teams. Each space supports its own settings, permissions, and navigation.
+
+Create a space via the dashboard at `https://dashboard.example.com/spaces/new`. Spaces enable isolated workflows while sharing common themes.
+
+<Callout kind="tip">
+  Start with one space per major project to avoid sprawl. Migrate content later if needed.
+</Callout>
+
+## Project Hierarchy
+
+Build a clear structure within spaces using folders and pages. The hierarchy mirrors your project's organization: spaces contain folders, folders contain pages and subfolders.
+
+```mermaid
+graph TD
+    A[Space: Docs] --> B[Folder: API]
+    A --> C[Folder: Guides]
+    B --> D[Page: Authentication.mdx]
+    B --> E[Page: Endpoints.mdx]
+    C --> F[Page: Quickstart.mdx]
+```
+
+This nested approach keeps navigation intuitive. You reference pages with paths like `{space}/{folder}/{page}`.
+
+## Content Versioning
+
+renatkram1352 handles versioning automatically via Git integration. You commit changes, create branches for features, and publish tagged releases.
+
+<Tabs>
+  <Tab title="Git Workflow" icon="git-branch">
+    Push changes to your space's repo:
+    
+````bash
+git add .
+git commit -m "Update authentication guide"
+git push origin main
+````
+
+    Merge previews appear in the dashboard.
+  </Tab>
+  <Tab title="Release Tags" icon="tag">
+    Tag stable versions:
+    
+````bash
+git tag v1.0.0
+git push origin v1.0.0
+````
+
+    Publish to `https://docs.example.com/{space}@v1.0.0`.
+  </Tab>
+</Tabs>
+
+<CodeGroup tabs="YAML,JSON">
+```yaml
+# space-config.yaml
+versioning:
+  provider: github
+  branch: main
+  tags: true
+```
+```json
+{
+  "versioning": {
+    "provider": "github",
+    "branch": "main",
+    "tags": true
+  }
+}
+```
+</CodeGroup>
+
+## Collaboration Model
+
+Teams collaborate through role-based access in spaces. Assign Viewer, Editor, or Admin roles. Changes trigger reviews and notifications.
+
+<ExpandableGroup>
+  <Expandable title="Role Permissions" default-open="true">
+    
+| Role   | Edit Pages | Manage Spaces | Review Changes |
+|--------|------------|---------------|----------------|
+| Viewer | No         | No            | View           |
+| Editor | Yes        | No            | Approve        |
+| Admin  | Yes        | Yes           | All            |
+
+  </Expandable>
+  <Expandable title="Best Practices">
+    - Use branches for drafts: `feature/new-guide`
+    - Enable approvals for production publishes
+    - Integrate with Slack via webhooks at `https://your-webhook-url.com/webhook`
+  </Expandable>
+</ExpandableGroup>
+
+<Steps>
+  <Step title="Set Up Collaboration" icon="users">
+    Invite team to your space.
+  </Step>
+  <Step title="Assign Roles">
+    Configure permissions in space settings.
+  </Step>
+  <Step title="Review Workflow">
+    Enable merge requests for changes.
+  </Step>
+</Steps>
+
+Master these concepts to build maintainable docs. Next, explore [Quickstart](/quickstart) for hands-on setup.

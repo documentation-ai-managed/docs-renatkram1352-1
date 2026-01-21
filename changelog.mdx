@@ -1,0 +1,127 @@
+---
+title: Changelog
+description: Review the version history of renatkram1352, including recent updates, new features, and resolved issues.
+---
+
+## Recent Changes
+
+<Callout kind="info">
+  Check this changelog regularly to stay informed about new features, improvements, and fixes in renatkram1352. Each release includes semantic versioning with clear tags for easy tracking.
+</Callout>
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Added real-time collaboration for shared documentation spaces
+- Introduced advanced search with full-text indexing across all pages
+
+## Improvements
+
+- Enhanced performance for large documentation sites with lazy loading
+- Updated UI components to support custom brand colors like `#3B82F6`
+
+## Bug Fixes
+
+- Fixed rendering issues with nested JSX components in MDX pages
+- Resolved parsing errors for special characters in prose content
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Integrated Mermaid diagram support using code blocks (no JSX component needed)
+- Added changelog-specific `<Update>` component for version history pages
+
+## Bug Fixes
+
+- Corrected frontmatter YAML parsing for descriptions with special characters
+- Fixed heading hierarchy enforcement starting with H2 only
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["breaking", "feature"]}>
+
+## Initial Release
+
+- Core MDX documentation generation with policy-compliant components
+- Full support for 15+ components including `<Steps>`, `<Tabs>`, `<CodeGroup>`, and `<Callout>`
+- Built-in escaping for `{`, `}`, `<`, `>` in prose to prevent parsing errors
+
+## Breaking Changes
+
+- Removed support for H1 headings; all pages now require frontmatter titles
+
+</Update>
+
+## Upgrade Instructions
+
+Follow these steps to upgrade renatkram1352 to the latest version. Always back up your documentation files first.
+
+<Steps>
+  <Step title="Check Current Version" icon="package">
+
+    Verify your installed version:
+
+````bash
+npm list renatkram1352
+````
+
+  </Step>
+  <Step title="Update Package" icon="upload">
+    <Tabs>
+      <Tab title="npm" icon="npm">
+````bash
+npm install renatkram1352@latest
+````
+      </Tab>
+      <Tab title="yarn" icon="yarn">
+````bash
+yarn add renatkram1352@latest
+````
+      </Tab>
+      <Tab title="pnpm" icon="package">
+````bash
+pnpm add renatkram1352@latest
+````
+      </Tab>
+    </Tabs>
+  </Step>
+  <Step title="Verify Changes" icon="check-circle">
+
+    Test your changelog page and other MDX files for parsing errors.
+
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  After upgrading, review your pages for compliance with new component rules, such as using 4 backticks for nested code blocks.
+</Callout>
+
+## Next Steps
+
+<Columns cols={3}>
+  <Card title="Quickstart" icon="rocket" href="/quickstart">
+    Get started with a new documentation site in minutes.
+  </Card>
+  <Card title="Customization" icon="settings" href="/configuration">
+    Learn how to apply your brand color `#3B82F6` and more.
+  </Card>
+  <Card title="Troubleshooting" icon="help-circle" href="/faq">
+    Common issues and solutions for MDX parsing errors.
+  </Card>
+</Columns>
+
+## Roadmap
+
+You can expect these upcoming features:
+
+| Feature | Status | Estimated Release |
+|---------|--------|-------------------|
+| AI-assisted content generation | Planned | v1.3.0 |
+| Multi-language documentation support | In Progress | v1.2.1 |
+| Advanced analytics dashboard | Planned | v1.4.0 |
+
+Stay tuned by subscribing to updates via your dashboard at `https://dashboard.example.com`.

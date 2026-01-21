@@ -1,0 +1,126 @@
+---
+title: Introduction to renatkram1352
+description: Welcome to renatkram1352's documentation space, a platform designed for organizing and managing project documentation efficiently. Discover key features and how it simplifies your workflow.
+---
+
+## Overview
+
+renatkram1352 provides a centralized space for your project documentation. You create, organize, and collaborate on docs without the hassle of scattered files or complex tools. Build wikis, guides, and references that scale with your team.
+
+This platform integrates Markdown editing, version control, and search, making documentation a seamless part of your workflow.
+
+## Key Features
+
+<Columns cols={3}>
+  <Card title="Intuitive Editor" icon="edit-3" href="#editor">
+    Write in Markdown with live previews. Add images, code blocks, and embeds effortlessly.
+  </Card>
+  <Card title="Version History" icon="git-branch" href="#versions">
+    Track changes, revert edits, and collaborate with merge requests.
+  </Card>
+  <Card title="Search & Navigation" icon="search" href="#search">
+    Full-text search finds content instantly. Organize with folders and tags.
+  </Card>
+</Columns>
+
+## Quick Start
+
+Get up and running in minutes.
+
+<Steps>
+  <Step title="Create Account" icon="user-plus">
+
+    Visit `https://renatkram1352.com` and sign up with your email.
+
+  </Step>
+  <Step title="New Space" icon="plus">
+
+    Click **New Documentation Space** and name it for your project.
+
+  </Step>
+  <Step title="Add First Page" icon="file-plus">
+
+    Create `introduction.mdx` and start writing.
+
+    <CodeGroup tabs="Markdown,MDX">
+      ```markdown
+      # Welcome
+      This is your first doc.
+      ```
+      ```jsx
+      ---
+      title: Welcome
+      ---
+      
+      ## Start Here
+      Add your content.
+      ```
+    </CodeGroup>
+
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Customize your space with the brand color `#3B82F6` in settings for a professional look.
+</Callout>
+
+## Quick Navigation
+
+Jump to essential guides:
+
+<Columns cols={2}>
+  <Card title="Quickstart" icon="zap" href="/quickstart">
+    Set up your first project space.
+  </Card>
+  <Card title="Authentication" icon="shield" href="/authentication">
+    Secure your docs with API keys.
+  </Card>
+  <Card title="Configuration" icon="settings" href="/configuration">
+    Advanced setup options.
+  </Card>
+  <Card title="Changelog" icon="git-commit" href="/changelog">
+    Latest updates and releases.
+  </Card>
+</Columns>
+
+## Brand Guidelines
+
+Follow these to maintain consistency.
+
+<Tabs>
+  <Tab title="Colors" icon="palette">
+
+    Primary: `#3B82F6`
+
+    Use `{primaryColor: '#3B82F6'}` in your theme config.
+
+    ```javascript
+    const theme = {
+      colors: {
+        primary: '#3B82F6',
+      },
+    };
+    ```
+
+  </Tab>
+  <Tab title="Typography" icon="type">
+
+    Headings: Bold, 24px+ for H2.
+
+    Body: 16px, line-height 1.6.
+
+  </Tab>
+</Tabs>
+
+<Expandable title="Advanced Customization" default-open="false">
+
+  Override defaults in `config.json`:
+
+  ```json
+  {
+    "brandColor": "#3B82F6",
+    "logo": "https://example.com/logo.png"
+  }
+  ```
+
+</Expandable>
